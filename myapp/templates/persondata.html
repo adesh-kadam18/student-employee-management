@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>person detils..</title>
+        <body>
+            <table border="2" width="70%">
+                <tr>
+                    <th>id</th>
+                    <th>Name</th>
+                    <th>address</th>
+                    <th>age</th>
+                </tr>
+                {%for p1 in persondata%}
+                <tr>
+                    <td>{{p1.id}}</td>
+                    <td>{{p1.pname}}</td>
+                    <td>{{p1.address}}</td>
+                    <td>{{p1.age}}</td>
+                </tr>
+                {%endfor%}
+            </table>
+        </body>
+        </html>

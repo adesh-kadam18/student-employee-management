@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>student information</title>
+        <body>
+          <center><table border="2">
+                <tr>
+                    <th> roll no</th>
+                    <th> name</th>
+                    <th> marks</th>
+                </tr>
+                {% for s1 in student_detials%}
+                <tr>
+                    <td>{{s1.Rollno}}</td>
+                     <td>{{s1.Name}}</td>
+                      <td>{{s1.Marks}}</td>
+                </tr>
+
+                 {% endfor %}
+</table></center>
+        </body>
+        </html>
+
